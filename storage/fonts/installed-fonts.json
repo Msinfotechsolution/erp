@@ -1,0 +1,10 @@
+{
+    "krishi": {
+        "normal": "D:\\xammp\\htdocs\\workspace-ms\\erp-senthur\\backend\\storage\\fonts\/krishi_normal_c9040bf319dfedc855066e5afbb8ce5f",
+        "bold": "krishi_bold_0e21feb1d9a208020b936deab51e2e58"
+    },
+    "lucidafax": {
+        "normal": "D:\\xammp\\htdocs\\workspace-ms\\erp-senthur\\backend\\storage\\fonts\/lucidafax_normal_14fe0e8ad1c4334ecf75cb2e575e0382",
+        "bold": "lucidafax_bold_14fe0e8ad1c4334ecf75cb2e575e0382"
+    }
+}
