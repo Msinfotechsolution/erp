@@ -151,5 +151,8 @@ class DatabaseSeeder extends Seeder
             'mobile' => '9876543212',
             'default_branch_id' => $defaultBranchId,
         ], $roleIds['inventory_staff'], $allBranchIds, $allCompanyIds);
+
+        // 5. Extra demo users for quick login (ops / lab / accounts)
+        $this->call(DemoUsersSeeder::class);
     }
 }
